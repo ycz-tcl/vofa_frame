@@ -1,0 +1,6 @@
+# vofa_frame CMake config
+
+include(CMakeFindDependencyMacro)
+# 如有依赖可在此find_dependency()
+
+include("${CMAKE_CURRENT_LIST_DIR}/vofa_frameTargets.cmake")
